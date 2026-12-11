@@ -1,0 +1,8 @@
+{
+ "release_test_patients.zip": "ad3bb981f3453fd7abffb35cc595a1c02197e409c581bff97c1265c33eb00d23",
+ "release_evidences.json": "281c78b044ae60514e28ecc9052d08a8225dd3e2db3f00f8788b99c47b05e0c0",
+ "release_conditions.json": "56edf4682d8e86a4209fc3a33932e50ce03d1cc1fecc326c26d5ef8fa5c24890",
+ "mediq/data/all_craft_md.jsonl": "658441e6c6692c84d78fdf1c5ddb406ee6705f4a43330f0f759a1b941d8bfcdc",
+ "mediq/data/all_dev_good.jsonl": "3bfc7090d060dd8d11e4237344ed78846707faab433a84d078191627ad3c9526",
+ "agentclinic/agentclinic_medqa_extended.jsonl": "d35d276481f3810f0fcb920c72f10b629ec4266d85ce5f8db1ae56467c9a5a34"
+}
