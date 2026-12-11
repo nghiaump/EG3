@@ -1,0 +1,55 @@
+{
+ "name": "Same-corpus baseline",
+ "description": "LLM questions about passages of the same four packs (one patient-voice and one lookup question per passage), hard negative = best passage from another document. No entity key, so the standard no-duplicates sampler is used. Two epochs to match the number of optimizer updates of KO within 10%.",
+ "base_model": "Qwen/Qwen3-Embedding-4B",
+ "instruction_family": "qwen",
+ "instructions": {
+  "query": "Instruct: Given a web search query, retrieve relevant passages that answer the query\nQuery:",
+  "document": "",
+  "symmetric": "Instruct: Retrieve semantically similar text\nQuery:"
+ },
+ "symmetric_tasks": [
+  "sym"
+ ],
+ "lora": {
+  "r": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "target_modules": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj",
+   "gate_proj",
+   "up_proj",
+   "down_proj"
+  ]
+ },
+ "loss": "CachedMultipleNegativesRankingLoss inside MatryoshkaLoss (scale 20, in-batch negatives plus hard-negative columns)",
+ "matryoshka_dims": [
+  2560,
+  768,
+  512,
+  256,
+  128
+ ],
+ "batch_size": 256,
+ "mini_batch_size": 4,
+ "learning_rate": 0.0001,
+ "warmup_ratio": 0.1,
+ "epochs": 2,
+ "max_seq_length": 1024,
+ "gradient_checkpointing": true,
+ "precision": "bf16",
+ "batch_sampler": "keyed (no two rows of one entity per batch); one pair type per batch, pair types sampled proportionally",
+ "seed_base": 20261017,
+ "seed_stride": 1000,
+ "pair_types": [
+  "S_info",
+  "S_patient"
+ ],
+ "reported": {
+  "rows_after_length_filter": 13126,
+  "optimizer_steps": 100
+ }
+}

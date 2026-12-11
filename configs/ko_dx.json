@@ -1,0 +1,68 @@
+{
+ "name": "KO+Dx",
+ "description": "Final model. KO pair types plus coverage pairs from a widened store (T1aN, T1bN, T2tN: forms of T1a, T1b, T2t on objects outside the core packs, no treatment) and diagnostic pairs, each to the disease card: T6N narratives for new diseases, VIG case vignettes, T7 quoted findings, T7R quoted risk factors. Diagnostic rows carry ecls/ncls labels for keyed batching. H100.",
+ "base_model": "Qwen/Qwen3-Embedding-4B",
+ "instruction_family": "qwen",
+ "instructions": {
+  "query": "Instruct: Given a web search query, retrieve relevant passages that answer the query\nQuery:",
+  "document": "",
+  "symmetric": "Instruct: Retrieve semantically similar text\nQuery:"
+ },
+ "symmetric_tasks": [
+  "sym"
+ ],
+ "lora": {
+  "r": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "target_modules": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj",
+   "gate_proj",
+   "up_proj",
+   "down_proj"
+  ]
+ },
+ "loss": "CachedMultipleNegativesRankingLoss inside MatryoshkaLoss (scale 20, in-batch negatives plus hard-negative columns)",
+ "matryoshka_dims": [
+  2560,
+  768,
+  512,
+  256,
+  128
+ ],
+ "batch_size": 256,
+ "mini_batch_size": 32,
+ "learning_rate": 0.0001,
+ "warmup_ratio": 0.1,
+ "epochs": 1,
+ "max_seq_length": 1024,
+ "gradient_checkpointing": true,
+ "precision": "bf16",
+ "batch_sampler": "keyed (no two rows of one entity per batch); one pair type per batch, pair types sampled proportionally",
+ "seed_base": 20261017,
+ "seed_stride": 1000,
+ "pair_types": [
+  "T1a",
+  "T1aN",
+  "T1b",
+  "T1bN",
+  "T2g",
+  "T2t",
+  "T2tN",
+  "T3",
+  "T4",
+  "T6",
+  "T6N",
+  "T7",
+  "T7R",
+  "VIG"
+ ],
+ "reported": {
+  "rows_after_length_filter": 49375,
+  "optimizer_steps": 164,
+  "note": "the keyed sampler emits only full collision-free batches, so an epoch ends before every row is used"
+ }
+}
