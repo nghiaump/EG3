@@ -200,8 +200,9 @@ clinical records used for an internal evaluation in the paper.
 
 ## License
 
-Code is released under the [Apache License 2.0](LICENSE). Benchmark files keep the licenses of their sources: CC BY 4.0 for
-DDXPlus-derived files and CC BY-SA 4.0 for ViDisAspect; see [`benchmarks/README.md`](benchmarks/README.md) for attribution.
+Copyright (c) 2026 Dai-Nghia Nguyen. Code is released under the [Apache License 2.0](LICENSE); see also [`NOTICE`](NOTICE).
+Benchmark files keep the licenses of their sources: CC BY 4.0 for DDXPlus-derived files and CC BY-SA 4.0 for ViDisAspect;
+see [`benchmarks/README.md`](benchmarks/README.md) for attribution.
 We thank the authors of DDXPlus, MediQ, CRAFT-MD, MedQA, AgentClinic and ViMedAQA, and the contributors of Vietnamese
 Wikipedia, for releasing their data.
 

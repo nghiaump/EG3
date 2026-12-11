@@ -1,0 +1,13 @@
+EG3: Entity-Aspect Knowledge Objects for Vietnamese Medical Retrieval
+Copyright (c) 2026 Dai-Nghia Nguyen
+
+This product includes software, prompts and benchmark data developed by Dai-Nghia Nguyen
+(University of Science, Vietnam National University Ho Chi Minh City).
+Code: Apache License 2.0 (see LICENSE).
+
+Third-party data in benchmarks/ keeps its own license:
+- benchmarks/ddxplus_vi/ and benchmarks/vidx_ret/ddxplus.jsonl are derived from DDXPlus
+  (Fansi Tchango et al., 2022; https://doi.org/10.6084/m9.figshare.22687585), CC BY 4.0.
+- benchmarks/vidisaspect/ contains text from Vietnamese Wikipedia (https://vi.wikipedia.org), CC BY-SA 4.0;
+  article titles and URLs are listed in benchmarks/vidisaspect/ATTRIBUTION.tsv.
+See benchmarks/README.md for sources, changes and attribution.
