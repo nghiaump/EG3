@@ -1,0 +1,12 @@
+Dưới đây là MỘT đoạn tài liệu {kind}.
+
+<đoạn>
+{text}
+</đoạn>
+
+Viết HAI câu hỏi tiếng Việt mà đoạn trên TRẢ LỜI ĐƯỢC (câu trả lời nằm trong đoạn):
+1. "patient": câu hỏi của một NGƯỜI BÌNH THƯỜNG tự kể vấn đề của mình hoặc người nhà, ngôi thứ nhất, lời lẽ đời thường (vd "Tôi bị … thì có sao không?").
+   Nếu đoạn ⛔ liên quan sức khoẻ cá nhân thì viết câu hỏi tò mò của người bình thường.
+2. "info": câu hỏi TRA CỨU thông tin ngắn gọn, rõ ràng (vd "… là gì?", "… điều trị thế nào?").
+Luật: câu hỏi phải tự đứng được; ⛔ viết "theo đoạn văn", "trong tài liệu"; ⛔ chép nguyên câu dài của đoạn.
+Trả JSON {{"patient": "...", "info": "..."}}.

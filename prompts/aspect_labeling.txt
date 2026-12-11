@@ -1,0 +1,10 @@
+Dưới đây là MỘT đoạn ghi chú y khoa tiếng Việt, nằm dưới tiêu đề "{heading}" (tiêu đề chỉ là NGỮ CẢNH — có thể không khớp nội dung), nói về "{entity}".
+
+<đoạn>
+{text}
+</đoạn>
+
+Đoạn trên chủ yếu cung cấp LOẠI thông tin nào? Xét NỘI DUNG đoạn, chọn MỘT số:
+{defs}
+0. không thuộc loại nào ở trên
+Trả JSON {{"axis": <số>}}.

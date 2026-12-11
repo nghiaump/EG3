@@ -1,0 +1,26 @@
+Dưới đây là MỘT đoạn ghi chú y khoa tiếng Việt về "{entity}".
+
+<đoạn>
+{text}
+</đoạn>
+
+Viết HAI câu hỏi tiếng Việt về "{entity}" mà đoạn trên TRẢ LỜI ĐƯỢC (câu trả lời nằm trong đoạn):
+1. "patient": câu hỏi của một NGƯỜI BÌNH THƯỜNG (người bệnh / người nhà), ngôi thứ nhất, lời lẽ đời thường.
+2. "info": câu hỏi TRA CỨU ngắn gọn, rõ ràng của sinh viên / bác sĩ.
+Luật: câu hỏi phải tự đứng được và nêu rõ đang hỏi về "{entity}" (hoặc cách gọi thông thường của nó); ⛔ viết "theo đoạn văn", "trong tài liệu";
+⛔ chép nguyên câu dài của đoạn.
+3. "axis": đoạn trên chủ yếu cung cấp LOẠI thông tin nào? Chọn MỘT số:
+1. từ triệu chứng / dữ kiện ⇒ hướng chẩn đoán, tiếp cận một lời than
+2. định nghĩa, dịch tễ, lâm sàng (triệu chứng, dấu hiệu, khám) của một bệnh
+3. phân biệt / so sánh hai hay nhiều bệnh
+4. tiêu chuẩn chẩn đoán, phân loại, phân độ, thang điểm
+5. thuốc cụ thể, liều, cách dùng
+6. các bước xử trí / điều trị, phác đồ, chỉ định điều trị
+7. thủ thuật, phẫu thuật, kỹ thuật can thiệp, chăm sóc
+8. cận lâm sàng, xét nghiệm, hình ảnh
+9. diễn tiến, biến chứng, tiên lượng, theo dõi
+10. nguyên nhân, yếu tố nguy cơ, dự phòng, tầm soát
+11. cơ chế bệnh sinh, sinh lý bệnh, giải phẫu bệnh
+12. giải phẫu, sinh lý bình thường, trị số bình thường
+0. không thuộc loại nào ở trên
+Trả JSON {{"patient": "...", "info": "...", "axis": <số>}}.

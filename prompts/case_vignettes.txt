@@ -1,0 +1,10 @@
+Dưới đây là các đoạn ghi chú y khoa về bệnh "{entity}" (triệu chứng, dấu hiệu khám, cận lâm sàng, yếu tố nguy cơ / tiền sử).
+
+<đoạn>
+{text}
+</đoạn>
+
+Viết HAI ca bệnh lâm sàng ngắn (văn phong bệnh án / đề thi, ngôi thứ ba), mỗi ca 5–9 câu: tuổi · giới · lý do vào viện · bệnh sử (khởi phát, diễn tiến, tính chất
+triệu chứng) · tiền sử / yếu tố nguy cơ (nếu đoạn có) · khám thực thể · cận lâm sàng (nếu đoạn có). CHỈ dùng dữ kiện có trong các đoạn (tuổi / giới chọn hợp lý).
+Luật: ⛔ nêu tên bệnh hay thuật ngữ chẩn đoán; ⛔ kết luận chẩn đoán; ⛔ viết "theo tài liệu".
+Trả JSON {{"cases": ["...", "..."]}}.

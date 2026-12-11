@@ -1,0 +1,9 @@
+Đoạn ghi chú y khoa về bệnh "{entity}":
+
+<đoạn>
+{text}
+</đoạn>
+
+Liệt kê các YẾU TỐ NGUY CƠ / TIỀN SỬ / ĐIỀU KIỆN THUẬN LỢI của bệnh được NÊU trong đoạn (tuổi, giới, thói quen, nghề nghiệp, bệnh nền, thuốc, phơi nhiễm, di truyền,
+dịch tễ…). Mỗi mục là một cụm CHÉP NGUYÊN VĂN liền mạch từ đoạn (⛔ viết lại, ⛔ thêm chữ). Đoạn không nêu ⇒ mảng rỗng.
+Trả JSON {{"risk_factors": ["...", "..."]}}.

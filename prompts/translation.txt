@@ -1,0 +1,9 @@
+Dịch các dòng tiếng Anh sau sang tiếng Việt y khoa chuẩn, đúng văn phong bác sĩ Việt Nam viết bệnh án.
+Luật:
+- Giữ nguyên MỌI con số, đơn vị, trị số xét nghiệm, ký hiệu viết tắt quốc tế (vd mmHg, CT, ECG) khi không có tên Việt thông dụng.
+- Giữ đúng {n} dòng, đúng thứ tự; mỗi dòng dịch đúng một dòng gốc. ⛔ thêm, ⛔ bỏ, ⛔ giải thích, ⛔ gộp dòng.
+- Tên khoá dạng "A > B: ..." thì dịch cả tên khoá.
+Trả JSON {{"lines": [...]}} gồm đúng {n} chuỗi.
+
+Các dòng:
+{body}

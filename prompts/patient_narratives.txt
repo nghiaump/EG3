@@ -1,0 +1,10 @@
+Dưới đây là các đoạn ghi chú y khoa về TRIỆU CHỨNG / DẤU HIỆU của bệnh "{entity}".
+
+<đoạn>
+{text}
+</đoạn>
+
+Viết HAI lời kể của một NGƯỜI BỆNH (ngôi thứ nhất, lời lẽ đời thường, như khi kể với bác sĩ) có bệnh này: nêu lý do đi khám và mô tả triệu chứng theo
+khởi phát · vị trí · tính chất · hướng lan · mức độ · thời gian · yếu tố tăng / giảm · triệu chứng kèm — CHỈ dùng thông tin có trong các đoạn trên.
+Luật: ⛔ nêu tên bệnh hay thuật ngữ chẩn đoán; ⛔ viết "theo tài liệu"; mỗi lời kể 2–5 câu.
+Trả JSON {{"narratives": ["...", "..."]}}.
