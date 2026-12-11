@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code or the benchmarks, please cite the paper below."
+title: "EG3: entity-aspect knowledge objects for Vietnamese medical retrieval (code and benchmarks)"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/nghiaump/EG3"
+version: "1.0.0"
+date-released: "2026-12-11"
+authors:
+  - family-names: Nguyen
+    given-names: Dai-Nghia
+    orcid: "https://orcid.org/0009-0001-8575-5634"
+    affiliation: "University of Science, Vietnam National University Ho Chi Minh City"
+  - family-names: Tran
+    given-names: Minh-Triet
+    orcid: "https://orcid.org/0000-0003-3046-3041"
+    affiliation: "University of Science, Vietnam National University Ho Chi Minh City"
+keywords:
+  - text embeddings
+  - medical information retrieval
+  - Vietnamese
+  - illness script
+  - contrastive learning
+  - knowledge organization
+preferred-citation:
+  type: conference-paper
+  title: "Entity-Aspect Knowledge Objects Teach Multilingual Embedders Vietnamese Medical Terminology"
+  authors:
+    - family-names: Nguyen
+      given-names: Dai-Nghia
+      orcid: "https://orcid.org/0009-0001-8575-5634"
+    - family-names: Tran
+      given-names: Minh-Triet
+      orcid: "https://orcid.org/0000-0003-3046-3041"
+  collection-title: "Proceedings of the International Conference on Agents and Artificial Intelligence (ICAART 2027)"
+  conference:
+    name: "International Conference on Agents and Artificial Intelligence (ICAART 2027)"
+    city: Valletta
+    country: MT
+  publisher:
+    name: SCITEPRESS
+  year: 2027
+  notes: "Full paper, to appear."

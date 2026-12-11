@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# outputs
+runs/
+models/
+work/
+
+# rebuilt benchmark text (see the build.py of each benchmark)
+benchmarks/vidx_ret/built/
+benchmarks/vimedaqa_aspect/built/
